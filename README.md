@@ -1,6 +1,6 @@
 # RewindAI — YouTube Video Q&A with RAG
 
-[![CI](https://github.com/your-username/rewind-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/your-username/rewind-ai/actions/workflows/ci.yml)
+[![CI](https://github.com/Abhijeet0703/Youtube-Rag/actions/workflows/ci.yml/badge.svg)](https://github.com/Abhijeet0703/Youtube-Rag/actions/workflows/ci.yml)
 
 RewindAI is a full-stack AI application that lets you have conversations with any YouTube video. Paste a video URL, and the system processes the transcript using a Retrieval-Augmented Generation (RAG) pipeline — enabling natural-language Q&A with timestamped, context-aware answers.
 
