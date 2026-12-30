@@ -1,4 +1,6 @@
 import Provider from '@/components/Provider';
+import { ToastProvider } from '@/components/ToastProvider';
+import ErrorBoundary from '@/components/ErrorBoundary';
 import '@/assets/styles/globals.css';
 
 export const metadata = {
@@ -11,7 +13,9 @@ const RootLayout = ({ children }) => {
     <html lang="en" className="dark">
       <body className="bg-black text-white">
         <Provider>
-          {children}
+          <ToastProvider>
+            <ErrorBoundary>{children}</ErrorBoundary>
+          </ToastProvider>
         </Provider>
       </body>
     </html>
